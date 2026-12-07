@@ -5,8 +5,7 @@
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Hana-max-oss/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A checkers engine in at most 4,096 bytes of Python 3.13 (standard library
-only), entered in make.fun's "The strongest checkers engine in 4 KB of
-Python" bounty. `main.py` plays the gauntlet through the env at
+only), entered in make.fun's strongest-checkers-engine bounty. `main.py` plays the gauntlet through the env at
 `MAKEFUN_ENV_URL` (POST /game, POST /move). The file is packed with the
 kit's own `makefun compress`; decompressing it yields the engine source
 plus a packed opening-book table.
@@ -29,7 +28,7 @@ How it plays:
   toward advancement, mobility, and a draw-contempt term that avoids
   the 40-ply no-capture draw when ahead.
 
-Licence: MIT, see LICENSE.
+MIT licence, see LICENSE.
 
 ## Run it
 
